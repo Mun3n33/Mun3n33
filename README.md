@@ -49,15 +49,6 @@ A machine-learning demo that accepts health-related inputs and returns a classif
 ![](https://nirzak-streak-stats.vercel.app/?user=mun3n33&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=mun3n33&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-### 🔝 Top Contributed Repos
-![](https://github-contributor-stats.vercel.app/api?username=mun3n33&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=mun3n33&icon=2&color=0)](https://visitcount.itsvg.in)
-
 ## Let’s connect
 
 I’m interested in internship opportunities, collaborative projects, and meeting people who enjoy building useful software.
