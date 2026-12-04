@@ -27,7 +27,11 @@ I’m interested in software engineering, applied machine learning, IT and oppor
  ### <img src='https://media1.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif?cid=ecf05e47x2g034i9pzwtzzsd3xgg2w9nr94t4tflbbgo3008&rid=giphy.gif' width='25' /> My Github Stats:
 ![Ryan's streak](https://streak-stats.demolab.com?user=apoorvtyagi&theme=dark&mode=weekly)
 
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mun3n33&theme=tokyonight" alt="GitHub Streak" />
+</p>
 
 ## Featured projects
 
