@@ -3,7 +3,7 @@
 ![GitHub Banner](https://readme-typing-svg.herokuapp.com?color=%23F7A41D&center=false&vCenter=true&lines=Junior+Developer)
 
 <p align="center">
-  <strong>Computer Science Student · Software Developer</strong><br />
+  <strong>Computer Science Student</strong><br />
   Building practical web applications and data-driven tools.
 </p>
 
